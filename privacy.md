@@ -4,6 +4,7 @@ title: Privacy Policy
 permalink: /privacy/
 ---
 
+# Privacy Policy / Kebijakan Privasi
 
 _Last updated / Terakhir diperbarui: 27 November 2026_
 
