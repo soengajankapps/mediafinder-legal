@@ -1,0 +1,50 @@
+---
+layout: default
+title: Privacy Policy
+permalink: /privacy/
+---
+
+
+_Last updated / Terakhir diperbarui: 27 November 2026_
+
+## English
+
+Media Finder helps you find your own photos, videos and documents by their content. It is built so that your files stay on your phone.
+
+**What the app reads.** With your permission, the app reads the photos and videos on your device and the documents in the folders you choose. It analyses them **on your device** to build a private search index (recognised text, objects, scenes, places, file fingerprints). The index is stored only inside the app on your phone.
+
+**What leaves your phone.**
+- **Nothing you own is uploaded.** Photos, videos, documents, the search index and your searches are never sent to us or anyone else.
+- **One-time download of search data.** To enable smart search and AI enhance, the app downloads data files from a file-hosting service. This is a plain download; none of your content is sent.
+- **Place names.** If "Place names from GPS" is on, the GPS coordinates stored in a photo are sent to your phone's built-in location-name service (provided by the operating system / Google) to get a town or street name. You can switch this off in Settings.
+- **Object selection** uses an on-device component provided by Google Play services, which may be downloaded once by the system.
+
+**No accounts, no ads, no analytics.** The app has no sign-in, shows no ads and contains no analytics or tracking.
+
+**Backups.** If you use "Backup index", the backup file is written only to the place you choose. Its contents are file names, folder paths and the search index; keep it private.
+
+**Deleting data.** Uninstalling the app or clearing its storage removes the index. Deleting backup files you made is up to you.
+
+**Children.** The app is not directed at children under 13.
+
+**Contact.** soengajank.apps@gmail.com
+
+## Bahasa Indonesia
+
+Media Finder membantu kamu menemukan foto, video, dan dokumen milikmu berdasarkan isinya. Semua file tetap berada di HP kamu.
+
+**Yang dibaca aplikasi.** Dengan izinmu, aplikasi membaca foto dan video di perangkat serta dokumen di folder yang kamu pilih. Semuanya dianalisis **di perangkat** untuk membuat indeks pencarian pribadi (teks yang terbaca, objek, adegan, lokasi, sidik file). Indeks hanya tersimpan di dalam aplikasi di HP kamu.
+
+**Yang keluar dari HP.**
+- **Tidak ada konten milikmu yang diunggah.** Foto, video, dokumen, indeks, dan riwayat pencarian tidak pernah dikirim ke kami atau pihak lain.
+- **Unduhan data pencarian sekali saja.** Untuk mengaktifkan pencarian pintar dan Pertajam AI, aplikasi mengunduh file data dari layanan hosting file. Ini hanya unduhan; tidak ada kontenmu yang dikirim.
+- **Nama lokasi.** Jika "Nama tempat dari GPS" aktif, koordinat GPS di foto dikirim ke layanan nama lokasi bawaan HP (disediakan sistem operasi / Google) untuk mendapatkan nama kota atau jalan. Bisa dimatikan di Pengaturan.
+- **Pilih objek** memakai komponen di perangkat dari Google Play services, yang mungkin diunduh sekali oleh sistem.
+
+**Tanpa akun, tanpa iklan, tanpa analitik.**
+
+**Backup.** File backup indeks hanya disimpan di tempat yang kamu pilih. Isinya nama file, lokasi folder, dan indeks pencarian; simpan secara pribadi.
+
+**Menghapus data.** Uninstall aplikasi atau hapus penyimpanannya untuk menghapus indeks. File backup yang kamu buat kamu hapus sendiri.
+
+**Kontak.** soengajank.apps@gmail.com
