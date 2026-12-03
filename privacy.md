@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy / Kebijakan Privasi
 
-_Last updated / Terakhir diperbarui: 27 November 2026_
+_Last updated / Terakhir diperbarui: 3 December 2026_
 
 ## English
 
@@ -16,7 +16,7 @@ Media Finder helps you find your own photos, videos and documents by their conte
 
 **What leaves your phone.**
 - **Nothing you own is uploaded.** Photos, videos, documents, the search index and your searches are never sent to us or anyone else.
-- **One-time download of search data.** To enable smart search and AI enhance, the app downloads data files from a file-hosting service. This is a plain download; none of your content is sent.
+- **One-time download of search data.** To enable smart search and AI enhance, the app downloads data files from our file host on GitHub (with a public fallback host). This is a plain download; none of your content is sent.
 - **Place names.** If "Place names from GPS" is on, the GPS coordinates stored in a photo are sent to your phone's built-in location-name service (provided by the operating system / Google) to get a town or street name. You can switch this off in Settings.
 - **Object selection** uses an on-device component provided by Google Play services, which may be downloaded once by the system.
 
@@ -38,7 +38,7 @@ Media Finder membantu kamu menemukan foto, video, dan dokumen milikmu berdasarka
 
 **Yang keluar dari HP.**
 - **Tidak ada konten milikmu yang diunggah.** Foto, video, dokumen, indeks, dan riwayat pencarian tidak pernah dikirim ke kami atau pihak lain.
-- **Unduhan data pencarian sekali saja.** Untuk mengaktifkan pencarian pintar dan Pertajam AI, aplikasi mengunduh file data dari layanan hosting file. Ini hanya unduhan; tidak ada kontenmu yang dikirim.
+- **Unduhan data pencarian sekali saja.** Untuk mengaktifkan pencarian pintar dan Pertajam AI, aplikasi mengunduh file data dari hosting file kami di GitHub (dengan hosting publik cadangan). Ini hanya unduhan; tidak ada kontenmu yang dikirim.
 - **Nama lokasi.** Jika "Nama tempat dari GPS" aktif, koordinat GPS di foto dikirim ke layanan nama lokasi bawaan HP (disediakan sistem operasi / Google) untuk mendapatkan nama kota atau jalan. Bisa dimatikan di Pengaturan.
 - **Pilih objek** memakai komponen di perangkat dari Google Play services, yang mungkin diunduh sekali oleh sistem.
 
