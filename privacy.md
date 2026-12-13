@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy / Kebijakan Privasi
 
-_Last updated / Terakhir diperbarui: 3 December 2026_
+_Last updated / Terakhir diperbarui: 13 December 2026_
 
 ## English
 
@@ -19,8 +19,9 @@ Media Finder helps you find your own photos, videos and documents by their conte
 - **One-time download of search data.** To enable smart search and AI enhance, the app downloads data files from our file host on GitHub (with a public fallback host). This is a plain download; none of your content is sent.
 - **Place names.** If "Place names from GPS" is on, the GPS coordinates stored in a photo are sent to your phone's built-in location-name service (provided by the operating system / Google) to get a town or street name. You can switch this off in Settings.
 - **Object selection** uses an on-device component provided by Google Play services, which may be downloaded once by the system.
+- **Technical diagnostics by Google's on-device recognition library.** Text recognition, object labels, language detection and translation run on your phone using Google's ML Kit library. ML Kit sends Google limited technical data for diagnostics and usage statistics: device model and OS version, app name and version, a random per-installation identifier, performance and error information. It never sends your photos, videos, documents, recognised text or searches. Details: https://developers.google.com/ml-kit/android-data-disclosure
 
-**No accounts, no ads, no analytics.** The app has no sign-in, shows no ads and contains no analytics or tracking.
+**No accounts, no ads, no tracking by us.** The app has no sign-in and shows no ads. We (the developer) do not receive any data from the app and use no analytics of our own.
 
 **Backups.** If you use "Backup index", the backup file is written only to the place you choose. Its contents are file names, folder paths and the search index; keep it private.
 
@@ -41,8 +42,9 @@ Media Finder membantu kamu menemukan foto, video, dan dokumen milikmu berdasarka
 - **Unduhan data pencarian sekali saja.** Untuk mengaktifkan pencarian pintar dan Pertajam AI, aplikasi mengunduh file data dari hosting file kami di GitHub (dengan hosting publik cadangan). Ini hanya unduhan; tidak ada kontenmu yang dikirim.
 - **Nama lokasi.** Jika "Nama tempat dari GPS" aktif, koordinat GPS di foto dikirim ke layanan nama lokasi bawaan HP (disediakan sistem operasi / Google) untuk mendapatkan nama kota atau jalan. Bisa dimatikan di Pengaturan.
 - **Pilih objek** memakai komponen di perangkat dari Google Play services, yang mungkin diunduh sekali oleh sistem.
+- **Diagnostik teknis dari pustaka pengenalan Google.** Pengenalan teks, label objek, deteksi bahasa, dan terjemahan berjalan di HP memakai pustaka ML Kit dari Google. ML Kit mengirim data teknis terbatas ke Google untuk diagnostik dan statistik penggunaan: model HP dan versi OS, nama dan versi aplikasi, ID acak per pemasangan, serta info performa dan error. Foto, video, dokumen, teks yang terbaca, dan pencarianmu tidak pernah dikirim. Rincian: https://developers.google.com/ml-kit/android-data-disclosure
 
-**Tanpa akun, tanpa iklan, tanpa analitik.**
+**Tanpa akun, tanpa iklan, tanpa pelacakan dari kami.** Kami (developer) tidak menerima data apa pun dari aplikasi dan tidak memakai analitik sendiri.
 
 **Backup.** File backup indeks hanya disimpan di tempat yang kamu pilih. Isinya nama file, lokasi folder, dan indeks pencarian; simpan secara pribadi.
 
