@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy / Kebijakan Privasi
 
-_Last updated / Terakhir diperbarui: 13 December 2026_
+_Last updated / Terakhir diperbarui: 24 December 2026_
 
 ## English
 
@@ -20,6 +20,8 @@ Media Finder helps you find your own photos, videos and documents by their conte
 - **Place names.** If "Place names from GPS" is on, the GPS coordinates stored in a photo are sent to your phone's built-in location-name service (provided by the operating system / Google) to get a town or street name. You can switch this off in Settings.
 - **Object selection** uses an on-device component provided by Google Play services, which may be downloaded once by the system.
 - **Technical diagnostics by Google's on-device recognition library.** Text recognition, object labels, language detection and translation run on your phone using Google's ML Kit library. ML Kit sends Google limited technical data for diagnostics and usage statistics: device model and OS version, app name and version, a random per-installation identifier, performance and error information. It never sends your photos, videos, documents, recognised text or searches. Details: https://developers.google.com/ml-kit/android-data-disclosure
+
+**iPhone and iPad.** The iOS version does not use Google Play services or ML Kit, so the two Google items above do not apply. Text, object and scene recognition run on the device, and the app sends no diagnostic data. If "Place names from GPS" is on, the GPS coordinates stored in a photo are sent to Apple's maps service to get a town or street name; you can switch this off in Settings. Photos kept in iCloud may be downloaded from your own iCloud account so they can be analysed on the device.
 
 **No accounts, no ads, no tracking by us.** The app has no sign-in and shows no ads. We (the developer) do not receive any data from the app and use no analytics of our own.
 
@@ -43,6 +45,8 @@ Media Finder membantu kamu menemukan foto, video, dan dokumen milikmu berdasarka
 - **Nama lokasi.** Jika "Nama tempat dari GPS" aktif, koordinat GPS di foto dikirim ke layanan nama lokasi bawaan HP (disediakan sistem operasi / Google) untuk mendapatkan nama kota atau jalan. Bisa dimatikan di Pengaturan.
 - **Pilih objek** memakai komponen di perangkat dari Google Play services, yang mungkin diunduh sekali oleh sistem.
 - **Diagnostik teknis dari pustaka pengenalan Google.** Pengenalan teks, label objek, deteksi bahasa, dan terjemahan berjalan di HP memakai pustaka ML Kit dari Google. ML Kit mengirim data teknis terbatas ke Google untuk diagnostik dan statistik penggunaan: model HP dan versi OS, nama dan versi aplikasi, ID acak per pemasangan, serta info performa dan error. Foto, video, dokumen, teks yang terbaca, dan pencarianmu tidak pernah dikirim. Rincian: https://developers.google.com/ml-kit/android-data-disclosure
+
+**iPhone dan iPad.** Versi iOS tidak memakai Google Play services maupun ML Kit, jadi dua poin tentang Google di atas tidak berlaku. Pengenalan teks, objek, dan adegan berjalan di perangkat, dan tidak ada data diagnostik yang dikirim aplikasi. Jika "Nama tempat dari GPS" aktif, koordinat GPS di foto dikirim ke layanan peta Apple untuk mendapatkan nama kota atau jalan; ini bisa dimatikan di Pengaturan. Foto yang tersimpan di iCloud dapat diunduh dari akun iCloud kamu sendiri untuk dianalisis di perangkat.
 
 **Tanpa akun, tanpa iklan, tanpa pelacakan dari kami.** Kami (developer) tidak menerima data apa pun dari aplikasi dan tidak memakai analitik sendiri.
 
